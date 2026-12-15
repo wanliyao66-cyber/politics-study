@@ -121,7 +121,7 @@
 | 运行时文件 | `index.html`（187 行）、`css/style.css`（443 行）、`js/question-bank.js`（3 行，约 331KB）、`js/storage.js`（82 行）、`js/quiz.js`（272 行）、`js/app.js`（697 行） |
 | 原卷核对图 | 42 张：`assets/images/paper_p01.jpg`～`paper_p42.jpg` |
 | 自动化测试 | 功能 28/28；复制 Chrome+Edge 28/28；题库校验 0 类问题 |
-| 版本管理 | Git 仓库（`main` 分支，远程 `origin` 为 GitHub 私有仓库 `wanliyao66-cyber/politics-study`）；仍保留 `backups/` 手工备份（不入库） |
+| 版本管理 | Git 仓库（`main` 分支，远程 `origin` 为 GitHub 私有仓库 `wanliyao66-cyber/politics-study`，已推送验证）；仍保留 `backups/` 手工备份（不入库） |
 
 > 详细数据结构、接口、行号与脚本定位分别见 `systemPatterns.md`、`techContext.md`、`progress.md`，以及 `docs/context/` 四份深度文档。
 

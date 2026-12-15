@@ -17,7 +17,7 @@
 | 自动化测试 | ✅ 功能 28/28、复制 28/28（Chrome+Edge），JS 报错 0，网络请求 0 |
 | 文档与规则 | ✅ `README.md`、`docs/context/` 四份、`docs/context/memory-bank/` 六份、`.clinerules/memory-bank.md`、`AGENTS.md`、`.workbuddy/memory/` |
 | 进行中的业务开发 | 无 |
-| 版本管理 | ✅ Git 仓库（`main` 分支）+ GitHub 私有仓库 `origin`；`.gitignore` 排除敏感信息、私人数据、缓存与 408OS 资料；仍保留 `backups/` 手工备份（不入库） |
+| 版本管理 | ✅ Git 仓库（`main` 分支）+ GitHub 私有仓库 `origin`；`.gitignore` 排除敏感信息、私人数据、缓存与 408OS 资料；仍保留 `backups/` 手工备份（不入库）；已推送并完成上传验证（2026-12-15） |
 
 ---
 
@@ -30,6 +30,8 @@
 | 2026-12-15（上午） | 新增「一键复制题目及解析」并通过 Chrome+Edge 测试；原有功能回归通过 | `index.html`、`js/app.js`、`js/quiz.js`、`css/style.css`、`scripts/test_copy.py`、`reports/复制功能测试报告.md`、`reports/复制功能测试结果.json`、3 张复制按钮截图；备份 `backups/2026-12-15_新增一键复制功能/`；`README.md` 更新 |
 | 2026-12-15（中午） | 建立 `docs/context/` 四份深度上下文文档与 `docs/context/memory-bank/` 六份 Memory Bank 核心文档（原位于 `AI项目上下文/` 与根目录 `memory-bank/`） | `docs/context/项目说明.md`、`技术架构.md`、`代码结构.md`、`数据与开发规范.md`；`docs/context/memory-bank/{projectbrief,productContext,systemPatterns,techContext,activeContext,progress}.md`；`.clinerules/memory-bank.md`、`AGENTS.md`；更新 `.workbuddy/memory/MEMORY.md` 与当天日志 |
 | 2026-12-15（下午） | Git 仓库初始化（`main`）、上下文文档统一归档 `docs/context/`、配置 `.gitignore`、首次提交并推送 GitHub 私有仓库；同步更新规则/文档/README | `.gitignore`、`docs/context/*`、`docs/context/memory-bank/*`、`AGENTS.md`、`.clinerules/memory-bank.md`、`README.md`；整理前备份 `backups/2026-12-15_Git仓库初始化与文档归档/`；GitHub 私有仓库 `wanliyao66-cyber/politics-study`（main） |
+
+> **上传验证（2026-12-15）**：GitHub 私有仓库 `wanliyao66-cyber/politics-study`，默认分支 `main`；首次推送后远程 `main` 与本地 HEAD 一致，共 92 个文件；远程文件树中无 `temp/`、`backups/`、`.workbuddy/`、`01_*`～`06_*`、`README_408OS.md`、PDF 或 `.env` 文件。
 
 ---
 

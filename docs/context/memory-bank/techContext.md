@@ -200,7 +200,7 @@ D:\python\python.exe scripts\final_report.py
 - **部署方式**：复制整个项目文件夹（至少包含运行时必需文件与 `assets/images/`）到任意本地目录即可使用；无需安装、构建、服务器或域名。
 - **迁移注意**：纯网页运行不依赖硬编码路径（相对路径引用 `css/`、`js/`、`assets/`）；但 Python 构建/测试脚本的 `BASE` 与浏览器路径需同步修改。
 - **浏览器存储隔离**：`localStorage` 按浏览器与 `file://` 策略隔离；换浏览器/设备/用户配置或清数据会丢失进度，迁移进度用「导出/导入学习记录」。
-- **GitHub 私有仓库**：`origin` → `https://github.com/wanliyao66-cyber/politics-study.git`，主分支 `main`。入库内容为源码、题库数据、脚本、测试报告/截图与上下文文档；`.gitignore` 排除原始 PDF、`temp/`、`backups/`、`.workbuddy/`、408OS 资料、`.env*`、密钥/证书/凭据与依赖缓存。`docs/context/` 统一存放项目上下文文档。
+- **GitHub 私有仓库**：`origin` → `https://github.com/wanliyao66-cyber/politics-study.git`，主分支 `main`；已于 2026-12-15 首次推送并验证（92 个文件，远程 `main` 与本地 HEAD 一致）。入库内容为源码、题库数据、脚本、测试报告/截图与上下文文档；`.gitignore` 排除原始 PDF、`temp/`、`backups/`、`.workbuddy/`、408OS 资料、`.env*`、密钥/证书/凭据与依赖缓存。`docs/context/` 统一存放项目上下文文档。
 - **无发布流程**：没有 CI/CD、无线上环境、无版本号文件；2026-12-15 起使用 Git 版本管理（`main` 分支），本机仍保留 `backups/` 手工备份与 `reports/` 记录（备份不入库）。
 
 ---
