@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研政治刷题 · 2027 终极预测 4 套卷</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 顶部栏 -->
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <div class="brand" id="brandHome" title="回到首页">
+      <span class="brand-mark">研</span>
+      <span class="brand-text">政治刷题</span>
+    </div>
+
+    <div class="paper-switch" id="paperSwitch" title="切换套卷（← →）"></div>
+
+    <div class="top-actions">
+      <button class="icon-btn" id="btnSearch" title="搜索题目 (/)"><span>🔍</span></button>
+      <button class="icon-btn" id="btnTheme" title="切换深浅色"><span id="themeIcon">🌙</span></button>
+      <button class="icon-btn" id="btnFont" title="调整字号"><span>Aa</span></button>
+      <button class="icon-btn" id="btnTools" title="工具与数据"><span>☰</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- 搜索栏 -->
+<div class="searchbar" id="searchbar" hidden>
+  <input type="search" id="searchInput" placeholder="搜索题干 / 选项 / 解析关键词，回车跳转…">
+  <div class="search-results" id="searchResults"></div>
+</div>
+
+<!-- 主体 -->
+<div class="layout">
+
+  <!-- 左侧答题卡 -->
+  <aside class="sidebar" id="sidebar">
+    <div class="side-card">
+      <div class="side-title">
+        <span>答题卡</span>
+        <span class="side-progress" id="sideProgress">0/38</span>
+      </div>
+      <div class="score-mini" id="scoreMini">客观得分 —</div>
+      <div class="answer-card" id="answerCard"></div>
+      <div class="legend">
+        <span><i class="dot st-correct"></i>正确</span>
+        <span><i class="dot st-wrong"></i>错误</span>
+        <span><i class="dot st-partial"></i>部分</span>
+        <span><i class="dot st-done"></i>已答</span>
+        <span><i class="dot st-pending"></i>待校验</span>
+      </div>
+    </div>
+
+    <div class="side-card filters" id="filterCard">
+      <div class="side-title"><span>筛选</span><button class="link-btn" id="btnClearFilter">清除</button></div>
+      <label class="fld">学科
+        <select id="fSubject"></select>
+      </label>
+      <label class="fld">年份
+        <select id="fYear"></select>
+      </label>
+      <label class="fld">套卷
+        <select id="fPaper"></select>
+      </label>
+      <label class="fld">题型
+        <select id="fType"></select>
+      </label>
+      <label class="fld">章节
+        <select id="fChapter"></select>
+      </label>
+      <div class="mode-row">
+        <button class="mode-btn active" data-mode="sequential">顺序</button>
+        <button class="mode-btn" data-mode="random">随机</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 题目区 -->
+  <main class="main" id="main">
+    <div class="paper-head">
+      <div class="breadcrumb" id="breadcrumb">题库 / 政治真题</div>
+      <h1 id="paperTitle">2027 考研政治终极预测 4 套卷（一）</h1>
+      <div class="paper-meta" id="paperMeta"></div>
+      <div class="progress-line"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-text" id="progressText"></div>
+    </div>
+
+    <div class="view-tabs">
+      <button class="view-tab active" data-view="all">整卷模式</button>
+      <button class="view-tab" data-view="single">单题模式</button>
+      <span class="view-hint" id="viewHint">↑ ↓ 切题 · ← → 切卷 · A B C D 选项 · Enter 提交</span>
+    </div>
+
+    <div id="questionList" class="question-list"></div>
+
+    <div class="pager" id="pager">
+      <button class="nav-btn" id="btnPrev">← 上一题</button>
+      <span class="pager-info" id="pagerInfo">1 / 38</span>
+      <button class="nav-btn" id="btnNext">下一题 →</button>
+    </div>
+
+    <div class="disclaimer" id="disclaimer">
+      题目与解析由本地 PDF 自动提取整理，仅供个人学习参考；如与官方出版物不一致，以官方出版物为准。
+    </div>
+  </main>
+</div>
+
+<!-- 底部估分条 -->
+<div class="footer-bar">
+  <div class="fb-left">
+    <span class="fb-score" id="fbScore">— / 100 分</span>
+    <button class="btn-primary" id="btnEstimate">估分</button>
+  </div>
+  <div class="fb-right">
+    <span id="fbStat">客观已答 0 / 33 · 主观已评 0 / 5</span>
+  </div>
+</div>
+
+<!-- 工具抽屉 -->
+<div class="drawer-mask" id="drawerMask" hidden></div>
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-head"><span>工具与数据</span><button class="icon-btn" id="btnCloseDrawer">✕</button></div>
+  <div class="drawer-body">
+    <section>
+      <h3>学习记录</h3>
+      <p class="tip">进度自动保存在本机浏览器。清除缓存前可导出备份。</p>
+      <div class="btn-row">
+        <button class="btn" id="btnExport">导出学习记录</button>
+        <button class="btn" id="btnImport">导入学习记录</button>
+      </div>
+      <div class="btn-row">
+        <button class="btn danger" id="btnResetPaper">重置本套答题记录</button>
+      </div>
+    </section>
+    <section>
+      <h3>题库管理</h3>
+      <p class="tip">支持导入符合统一结构的 JSON 题库文件，新增试卷无需改动网页。</p>
+      <div class="btn-row">
+        <button class="btn" id="btnImportBank">导入 JSON 题库</button>
+        <button class="btn" id="btnClearBank">清除已导入题库</button>
+      </div>
+      <div class="bank-info" id="bankInfo"></div>
+    </section>
+    <section>
+      <h3>显示</h3>
+      <div class="btn-row">
+        <button class="btn" id="btnTheme2">切换深浅色</button>
+        <button class="btn" id="btnFont2">字号循环</button>
+      </div>
+      <p class="tip" id="fontTip">当前字号：标准</p>
+    </section>
+    <section>
+      <h3>快捷键</h3>
+      <ul class="keylist">
+        <li><kbd>↑</kbd><kbd>↓</kbd> 上一题 / 下一题</li>
+        <li><kbd>←</kbd><kbd>→</kbd> 上一套 / 下一套</li>
+        <li><kbd>A</kbd><kbd>B</kbd><kbd>C</kbd><kbd>D</kbd> 选择/取消选项</li>
+        <li><kbd>Enter</kbd> 提交答案 / <kbd>Space</kbd> 查看解析</li>
+        <li><kbd>/</kbd> 搜索题目</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<!-- 复制反馈提示 -->
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite"></div>
+
+<!-- 估分弹窗 -->
+<div class="modal-mask" id="modalMask" hidden>
+  <div class="modal" id="modal">
+    <div class="modal-head"><span>本次卷面估分</span><button class="icon-btn" id="btnCloseModal">✕</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<input type="file" id="fileRecord" accept=".json,application/json" hidden>
+<input type="file" id="fileBank" accept=".json,application/json" multiple hidden>
+
+<script src="js/question-bank.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

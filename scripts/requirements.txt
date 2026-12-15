@@ -1,0 +1,14 @@
+# PDF 提取 / OCR / 题库生成 所需 Python 依赖（仅题库再生成时需要，刷题网站本身不需要）
+# 建议使用 Python 3.11（本机 D:\python\python.exe 已具备以下环境）
+pymupdf>=1.24
+pdfplumber>=0.11
+pillow>=10
+numpy>=1.26
+rapidocr_onnxruntime>=1.4
+
+# 可选：Tesseract-OCR 5.x + chi_sim 中文语言包（用于交叉核对，非必需）
+#   本机已安装 E:\Program Files\Tesseract-OCR\tesseract.exe
+#   chi_sim.traineddata 已下载至 temp/ 并复制到其 tessdata 目录
+
+# 网页功能测试（可选）
+playwright>=1.40

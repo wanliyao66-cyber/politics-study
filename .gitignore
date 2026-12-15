@@ -1,0 +1,60 @@
+# 敏感信息与本地私有数据
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+.ssh/
+secrets.*
+credentials.*
+*.secret
+*.token
+
+# 私人数据 / 仅本地保留（不入库）
+/.workbuddy/
+/backups/
+/temp/
+/*.pdf
+*.pdf
+
+# 408OS 独立研究资料（与刷题站无关，不进本仓库）
+/01_安装包与文件结构分析/
+/02_逆向分析报告/
+/03_技术架构图/
+/04_GitHub开源项目/
+/05_复刻开发方案/
+/06_可运行Demo/
+/README_408OS.md
+
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.log
+*.whl
+*.tmp
+*.bak
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini

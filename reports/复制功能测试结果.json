@@ -1,0 +1,147 @@
+{
+  "time": "2026-12-15 12:18:33",
+  "passed": 28,
+  "total": 28,
+  "results": [
+    {
+      "name": "Chrome · file:// 离线打开无 JS 报错、无网络请求",
+      "status": "PASS",
+      "detail": "标题=考研政治刷题 · 2027 终极预测 4 套卷"
+    },
+    {
+      "name": "Chrome · 每张题目卡片右上角均有复制按钮",
+      "status": "PASS",
+      "detail": "38 卡片 / 38 按钮"
+    },
+    {
+      "name": "Chrome · 单选题：解析折叠时复制题目+答案+完整解析",
+      "status": "PASS",
+      "detail": "长度 530 字符"
+    },
+    {
+      "name": "Chrome · 多选题：解析折叠时复制题目+答案+完整解析",
+      "status": "PASS",
+      "detail": "长度 440 字符"
+    },
+    {
+      "name": "Chrome · 材料分析题：复制完整材料+参考答案+解析",
+      "status": "PASS",
+      "detail": "长度 1235 字符"
+    },
+    {
+      "name": "Chrome · 解析展开状态复制完整解析（与折叠态一致）",
+      "status": "PASS",
+      "detail": "展开/折叠复制结果一致 · 长度 440"
+    },
+    {
+      "name": "Chrome · 切换不同题目后复制内容准确对应当前题目",
+      "status": "PASS",
+      "detail": "已切换至第10题并准确复制"
+    },
+    {
+      "name": "Chrome · 单题模式下复制按钮可用且内容准确",
+      "status": "PASS",
+      "detail": "单题模式复制 p1-q11 成功 · 长度 433"
+    },
+    {
+      "name": "Chrome · 切换套卷后复制内容准确对应新套卷",
+      "status": "PASS",
+      "detail": "第二套第22题 · 长度 724"
+    },
+    {
+      "name": "Chrome · 备用复制方案（execCommand）离线可用",
+      "status": "PASS",
+      "detail": "navigator.clipboard 不可用时 execCommand 备用成功 · 长度 440"
+    },
+    {
+      "name": "Chrome · 自动复制全部失败时兜底为手动复制弹窗",
+      "status": "PASS",
+      "detail": "自动复制失败时弹窗含完整文本并可全选"
+    },
+    {
+      "name": "Chrome · 悬停提示、深色模式与移动端适配",
+      "status": "PASS",
+      "detail": "悬停提示/深色模式/390px 移动端均正常，无横向溢出"
+    },
+    {
+      "name": "Chrome · 复制不修改学习进度记录",
+      "status": "PASS",
+      "detail": "localStorage 学习记录未被复制操作修改"
+    },
+    {
+      "name": "Chrome · 全程无新增 JS 报错",
+      "status": "PASS",
+      "detail": "0 错误"
+    },
+    {
+      "name": "Edge · file:// 离线打开无 JS 报错、无网络请求",
+      "status": "PASS",
+      "detail": "标题=考研政治刷题 · 2027 终极预测 4 套卷"
+    },
+    {
+      "name": "Edge · 每张题目卡片右上角均有复制按钮",
+      "status": "PASS",
+      "detail": "38 卡片 / 38 按钮"
+    },
+    {
+      "name": "Edge · 单选题：解析折叠时复制题目+答案+完整解析",
+      "status": "PASS",
+      "detail": "长度 530 字符"
+    },
+    {
+      "name": "Edge · 多选题：解析折叠时复制题目+答案+完整解析",
+      "status": "PASS",
+      "detail": "长度 440 字符"
+    },
+    {
+      "name": "Edge · 材料分析题：复制完整材料+参考答案+解析",
+      "status": "PASS",
+      "detail": "长度 1235 字符"
+    },
+    {
+      "name": "Edge · 解析展开状态复制完整解析（与折叠态一致）",
+      "status": "PASS",
+      "detail": "展开/折叠复制结果一致 · 长度 440"
+    },
+    {
+      "name": "Edge · 切换不同题目后复制内容准确对应当前题目",
+      "status": "PASS",
+      "detail": "已切换至第10题并准确复制"
+    },
+    {
+      "name": "Edge · 单题模式下复制按钮可用且内容准确",
+      "status": "PASS",
+      "detail": "单题模式复制 p1-q11 成功 · 长度 433"
+    },
+    {
+      "name": "Edge · 切换套卷后复制内容准确对应新套卷",
+      "status": "PASS",
+      "detail": "第二套第22题 · 长度 724"
+    },
+    {
+      "name": "Edge · 备用复制方案（execCommand）离线可用",
+      "status": "PASS",
+      "detail": "navigator.clipboard 不可用时 execCommand 备用成功 · 长度 440"
+    },
+    {
+      "name": "Edge · 自动复制全部失败时兜底为手动复制弹窗",
+      "status": "PASS",
+      "detail": "自动复制失败时弹窗含完整文本并可全选"
+    },
+    {
+      "name": "Edge · 悬停提示、深色模式与移动端适配",
+      "status": "PASS",
+      "detail": "悬停提示/深色模式/390px 移动端均正常，无横向溢出"
+    },
+    {
+      "name": "Edge · 复制不修改学习进度记录",
+      "status": "PASS",
+      "detail": "localStorage 学习记录未被复制操作修改"
+    },
+    {
+      "name": "Edge · 全程无新增 JS 报错",
+      "status": "PASS",
+      "detail": "0 错误"
+    }
+  ]
+}

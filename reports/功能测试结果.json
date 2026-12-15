@@ -1,0 +1,149 @@
+{
+ "testedAt": "2026-12-15 12:19",
+ "total": 28,
+ "passed": 28,
+ "failed": 0,
+ "jsErrors": [],
+ "results": [
+  {
+   "name": "本地 file:// 直接打开，无 JS 报错",
+   "status": "PASS",
+   "detail": "页面标题=考研政治刷题 · 2027 终极预测 4 套卷"
+  },
+  {
+   "name": "题库渲染（整卷模式题目卡片）",
+   "status": "PASS",
+   "detail": "38 张卡片"
+  },
+  {
+   "name": "JS 题库装载",
+   "status": "PASS",
+   "detail": "共 152 题 / 4 套"
+  },
+  {
+   "name": "存在可判分的已校验单选题",
+   "status": "PASS",
+   "detail": "{'id': 'p1-q1', 'ans': 'B', 'no': 1, 'paper': 1}"
+  },
+  {
+   "name": "点击选项进入选中态",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "单选题提交后自动判分为正确",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "正确选项标绿、解析展开",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "答题状态写入 localStorage",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "多选题少选判定为「部分/少选」",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "多选题全选判定为正确",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "排除错误选项（删除线/降透明度）",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "恢复被排除选项",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "答题卡渲染 38 个题号",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "题号快速跳转",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "套卷切换控件",
+   "status": "PASS",
+   "detail": "4 套"
+  },
+  {
+   "name": "切换套卷后题目更新",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "深色模式切换",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "单题模式（方便截图）",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "下一题按钮",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "题目关键词搜索",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "关闭/刷新网页后继续答题（进度自动保存）",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "估分弹窗与客观题得分",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "导出学习记录",
+   "status": "PASS",
+   "detail": "文件名=考研刷题-学习记录-2026-12-15.json"
+  },
+  {
+   "name": "批量导入 JSON 题库",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "清除已导入题库",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "重置单套答题记录",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "name": "键盘快捷键（↓ 切题）",
+   "status": "PASS",
+   "detail": "1 / 38 -> 2 / 38"
+  },
+  {
+   "name": "页面截图",
+   "status": "PASS",
+   "detail": "E:\\工作台\\考研刷题网站\\reports\\网页截图.png"
+  }
+ ]
+}
